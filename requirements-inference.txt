@@ -1,0 +1,12 @@
+numpy==1.26.4
+Pillow==11.3.0
+jiwer==4.0.0
+matplotlib
+fonttools==4.66.1
+einops==0.8.2
+gdown==6.4.2
+PyYAML==6.0.3
+reportlab
+pypdf
+requests
+tqdm
